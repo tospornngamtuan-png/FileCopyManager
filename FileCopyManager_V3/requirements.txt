@@ -1,0 +1,5 @@
+# File Copy Manager V3
+# JPEG logo / image support
+Pillow>=10.0
+# สำหรับสร้าง EXE
+pyinstaller>=6.0
